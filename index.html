@@ -1,100 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Product Gallery - Responsive 3-Card Showcase</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <!-- Skip link for accessibility -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-    
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
     <main id="main-content">
-        <section class="gallery-section" aria-label="Product Gallery">
-            <!-- Header with title and theme toggle -->
-            <div class="gallery-header">
-                <h1 class="gallery-title">Featured Products</h1>
-                
-                <!-- Theme toggle button -->
-                <button 
-                    class="theme-toggle" 
-                    id="theme-toggle"
-                    aria-pressed="false"
-                    aria-label="Toggle between light and dark theme"
-                    title="Switch theme">
-                    <span class="theme-icon visible" aria-hidden="true">☀️</span>
-                    <span class="theme-icon hidden" aria-hidden="true">🌙</span>
-                    <span id="theme-label">Light</span>
+      <section class="gallery-section" aria-label="Product Gallery">
+        <!-- Header with title and theme toggle -->
+        <div class="gallery-header">
+          <h1 class="gallery-title">Featured Products</h1>
+
+          <!-- Theme toggle button -->
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-pressed="false"
+            aria-label="Toggle between light and dark theme"
+            title="Switch theme"
+          >
+            <span class="theme-icon visible" aria-hidden="true">☀️</span>
+            <span class="theme-icon hidden" aria-hidden="true">🌙</span>
+            <span id="theme-label">Light</span>
+          </button>
+        </div>
+
+        <!-- Product cards grid -->
+        <div class="cards-grid" role="region" aria-label="Product cards">
+          <!-- Card 1: Aurora Headphones -->
+          <article class="product-card" tabindex="0">
+            <img
+              src="https://via.placeholder.com/300x200/4a90e2/ffffff?text=Aurora+Headphones"
+              alt="Aurora Headphones - Noise-cancelling over-ear headphones"
+              class="card-image"
+            />
+            <div class="card-content">
+              <h2 class="card-name">Aurora Headphones</h2>
+              <p class="card-description">
+                Noise-cancelling over-ear headphones with 24h battery.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">$129</span>
+                <button
+                  class="btn-primary"
+                  aria-label="View Aurora Headphones product details"
+                >
+                  View product
                 </button>
+              </div>
             </div>
-            
-            <!-- Product cards grid -->
-            <div class="cards-grid" role="region" aria-label="Product cards">
-                
-                <!-- Card 1: Aurora Headphones -->
-                <article class="product-card" tabindex="0">
-                    <img 
-                        src="https://via.placeholder.com/300x200/4a90e2/ffffff?text=Aurora+Headphones" 
-                        alt="Aurora Headphones - Noise-cancelling over-ear headphones"
-                        class="card-image">
-                    <div class="card-content">
-                        <h2 class="card-name">Aurora Headphones</h2>
-                        <p class="card-description">
-                            Noise-cancelling over-ear headphones with 24h battery.
-                        </p>
-                        <div class="card-footer">
-                            <span class="card-price">$129</span>
-                            <button class="btn-primary" aria-label="View Aurora Headphones product details">
-                                View product
-                            </button>
-                        </div>
-                    </div>
-                </article>
-                
-                <!-- Card 2: Solace Lamp -->
-                <article class="product-card" tabindex="0">
-                    <img 
-                        src="https://via.placeholder.com/300x200/e2a74a/ffffff?text=Solace+Lamp" 
-                        alt="Solace Lamp - Dimmable smart desk lamp"
-                        class="card-image">
-                    <div class="card-content">
-                        <h2 class="card-name">Solace Lamp</h2>
-                        <p class="card-description">
-                            Dimmable smart desk lamp with warm/cool modes.
-                        </p>
-                        <div class="card-footer">
-                            <span class="card-price">$59</span>
-                            <button class="btn-primary" aria-label="View Solace Lamp product details">
-                                View product
-                            </button>
-                        </div>
-                    </div>
-                </article>
-                
-                <!-- Card 3: Breeze Bottle -->
-                <article class="product-card" tabindex="0">
-                    <img 
-                        src="https://via.placeholder.com/300x200/4ae290/ffffff?text=Breeze+Bottle" 
-                        alt="Breeze Bottle - Insulated stainless steel water bottle"
-                        class="card-image">
-                    <div class="card-content">
-                        <h2 class="card-name">Breeze Bottle</h2>
-                        <p class="card-description">
-                            Insulated stainless steel water bottle, 750ml.
-                        </p>
-                        <div class="card-footer">
-                            <span class="card-price">$24</span>
-                            <button class="btn-primary" aria-label="View Breeze Bottle product details">
-                                View product
-                            </button>
-                        </div>
-                    </div>
-                </article>
-                
+          </article>
+
+          <!-- Card 2: Solace Lamp -->
+          <article class="product-card" tabindex="0">
+            <img
+              src="https://via.placeholder.com/300x200/e2a74a/ffffff?text=Solace+Lamp"
+              alt="Solace Lamp - Dimmable smart desk lamp"
+              class="card-image"
+            />
+            <div class="card-content">
+              <h2 class="card-name">Solace Lamp</h2>
+              <p class="card-description">
+                Dimmable smart desk lamp with warm/cool modes.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">$59</span>
+                <button
+                  class="btn-primary"
+                  aria-label="View Solace Lamp product details"
+                >
+                  View product
+                </button>
+              </div>
             </div>
-        </section>
+          </article>
+
+          <!-- Card 3: Breeze Bottle -->
+          <article class="product-card" tabindex="0">
+            <img
+              src="https://via.placeholder.com/300x200/4ae290/ffffff?text=Breeze+Bottle"
+              alt="Breeze Bottle - Insulated stainless steel water bottle"
+              class="card-image"
+            />
+            <div class="card-content">
+              <h2 class="card-name">Breeze Bottle</h2>
+              <p class="card-description">
+                Insulated stainless steel water bottle, 750ml.
+              </p>
+              <div class="card-footer">
+                <span class="card-price">$24</span>
+                <button
+                  class="btn-primary"
+                  aria-label="View Breeze Bottle product details"
+                >
+                  View product
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
